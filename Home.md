@@ -1,5 +1,6 @@
 Tested for:
 
-Chrome for Window, Linux, and OS X. IE
+1) Chrome for Window, Linux, and OS X.
+2) IE.
 
 Not working for: Firefox, Safari.
