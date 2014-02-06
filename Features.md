@@ -1,0 +1,6 @@
+The web front-end exposes all features supported by MPEG-DASH/DASH-IF ISO Segment Validator, except:
+
+1. Dynamic MPDs.
+2. Sub-representations.
+
+(list to be reviewed and completed)
