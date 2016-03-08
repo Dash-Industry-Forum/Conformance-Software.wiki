@@ -6,7 +6,6 @@ You can provide a local test MPD by uploading, or offer an URL to the MPD file, 
 
 eg. [http://vm1.dashif.org/conformance/current/webfe/conformancetest.php?mpdurl=http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd](http://vm1.dashif.org/conformance/current/webfe/conformancetest.php?mpdurl=http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd)
 
-
 * via a command line tool. 
 
 It's very convenient with wget or curl. The format is:
@@ -18,7 +17,6 @@ It's very convenient with wget or curl. The format is:
 Here `MPDlocation` is the URL of the test MPD file. `Output` is the file name where you want to save the conformance result. If you want to display it directly in the console, then simply replace it with -. Curl output the result to display by default. 
 
 An example is: `wget --post-data 'urlcode=["http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd","mpdvalidator",0]' -q http://vm1.dashif.org/conformance/current/webfe/process.php -O -`
-
 
 * via a simple test page. 
 
