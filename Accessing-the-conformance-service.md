@@ -24,4 +24,4 @@ An example is: `wget --post-data 'urlcode=["http://dash.edgesuite.net/dash264/Te
 
 # Integration in a Web-service.
 
-A Simple test page is provided as an example executes conformance test with just a few lines of JavaScript code. This sample page redirects to the result folder when the conformance is finished (please make sure to allow the pop-ups from the test page). The URL is [http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html](http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html). 
+A Simple test page is provided as an example to execute conformance test with just a few lines of JavaScript code. This sample page redirects to the result folder when the conformance is finished (please make sure to allow the pop-ups from the test page). The URL is [http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html](http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html). 
