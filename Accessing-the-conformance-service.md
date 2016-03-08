@@ -4,7 +4,7 @@ There are three ways to access our conformance service.
 
 You can provide a local test MPD by uploading, or offer an URL to the MPD file, then click "submit". Another approach is passing the URL by appending an argument `?mpdurl=MPDlocation` to the link. 
 
-eg. `http://vm1.dashif.org/conformance/current/webfe/conformancetest.php?mpdurl=http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd`
+eg. [http://vm1.dashif.org/conformance/current/webfe/conformancetest.php?mpdurl=http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd](http://vm1.dashif.org/conformance/current/webfe/conformancetest.php?mpdurl=http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd)
 
 * via the command line tool. 
 
@@ -20,5 +20,5 @@ An example is: `wget --post-data 'urlcode=["http://dash.edgesuite.net/dash264/Te
 
 * via a simple test page. 
 
-This test page redirects to the result folder when the conformance is finished (please make sure to allow the pop-ups from the test page). The URL is `http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html`.
+This test page redirects to the result folder when the conformance is finished (please make sure to allow the pop-ups from the test page). The URL is [http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html](http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html).
 Currently the test MPD cannot be changed. 
