@@ -4,7 +4,7 @@ This file offers all the information you could get from the conformance service.
 
 An example is:
 
-`<root>
+<root>
 
 <Progress>
 
@@ -58,7 +58,7 @@ An example is:
 
 </Results>
 
-</root>`
+</root>
 
 * `percent` shows the processed percentage of the current representation. 
 
