@@ -9,3 +9,4 @@ Not working for: Firefox, Safari.
 
 ## [Features](https://github.com/Dash-Industry-Forum/Conformance-Software/wiki/Features)
 ## [Usage](https://github.com/Dash-Industry-Forum/Conformance-Software/wiki/Accessing-the-conformance-service)
+## [Results](https://github.com/Dash-Industry-Forum/Conformance-Software/wiki/Conformance-Results)
