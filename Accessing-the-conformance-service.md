@@ -19,11 +19,11 @@ OR
 `curl -d 'urlcode=["MPDlocation","mpdvalidator",0]' http://vm1.dashif.org/conformance/current/webfe/process.php`
 
 * `MPDlocation` is the URL of the test MPD file. 
-* Pass 1 instead of 0 to run MPD conformance only
+* Pass 1 instead of 0 to run MPD conformance only.
 * `Output` is the file name where you want to save the conformance result. If you want to display it directly in the console, then simply replace it with -. Curl output the result to display by default. 
 
 An example is: `wget --post-data 'urlcode=["http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd","mpdvalidator",0]' -q http://vm1.dashif.org/conformance/current/webfe/process.php -O -`
 
-# Integration in a Web-service.
+# Integration in a Web-service
 
 A Simple test page is provided as an example to execute conformance test with just a few lines of JavaScript code. This sample page redirects to the result folder when the conformance is finished (please make sure to allow the pop-ups from the test page). The URL is [http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html](http://vm1.dashif.org/conformance/current/webfe/SimpleTest.html). 
