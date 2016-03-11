@@ -10,7 +10,7 @@ eg. [http://vm1.dashif.org/conformance/current/webfe/conformancetest.php?mpdurl=
 
 # Via command line 
 
-It's very convenient with wget or curl. The format is:
+It's very convenient with wget or curl. For test vectors on a server, the format is:
 
 `wget --post-data 'urlcode=["MPDlocation","mpdvalidator",0]' -q http://vm1.dashif.org/conformance/current/webfe/process.php -O Output`
 
@@ -23,6 +23,13 @@ OR
 * `Output` is the file name where you want to save the conformance result. If you want to display it directly in the console, then simply replace it with -. Curl output the result to display by default. 
 
 An example is: `wget --post-data 'urlcode=["http://dash.edgesuite.net/dash264/TestCases/1a/qualcomm/1/MultiRate.mpd","mpdvalidator",0]' -q http://vm1.dashif.org/conformance/current/webfe/process.php -O -`
+
+If you want to test a local MPD file, please use the following format:
+
+`curl -F 'afile=@file_location' -F 'urlcode=["upload","mpdvalidator",1]' http://vm1.dashif.org/conformance/current/webfe/process.php`
+
+`file_location` is the local path of your MPD file.
+The software only does a MPD conformance test no matter if you pass 1 or 0 here.
 
 For more details, please refer to [Conformance Results](https://github.com/Dash-Industry-Forum/Conformance-Software/wiki/Conformance-Results).
 
