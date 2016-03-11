@@ -28,8 +28,11 @@ If you want to test a local MPD file, please use the following format:
 
 `curl -F 'afile=@file_location' -F 'urlcode=["upload","mpdvalidator",1]' http://vm1.dashif.org/conformance/current/webfe/process.php`
 
-`file_location` is the local path of your MPD file.
-The software only does a MPD conformance test no matter if you pass 1 or 0 here.
+* `file_location` is the local path of your MPD file.
+* The software only does a MPD conformance test no matter if you pass 1 or 0 here.
+
+For example:
+`curl -F 'afile=@/home/xxx/MultiRate.mpd' -F 'urlcode=["upload","mpdvalidator",1]' http://vm1.dashif.org/conformance/current/webfe/process.php`
 
 For more details, please refer to [Conformance Results](https://github.com/Dash-Industry-Forum/Conformance-Software/wiki/Conformance-Results).
 
