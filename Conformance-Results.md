@@ -23,7 +23,7 @@ An example is:
 
     </Progress>
 
-    <completed>true</completed>
+    <completed time="1457720799">true</completed>
 
     <MPDError>0</MPDError>
 
@@ -70,7 +70,7 @@ An example is:
 
 * `dataDownloaded` shows the amount of data downloaded for the current representation.
 
-* `completed` shows the conformance status.
+* `completed` shows the conformance status. `time` is the timestamp showing the difference of UTC time and epoch time in seconds.
 
 * `MPDError` shows if there is an error loading the MPD file. The value is 1 when the MPD file cannot be loaded.
 
@@ -82,4 +82,4 @@ An example is:
 
 * `CrossRepresentation` shows if each adaptation set passed cross representation test. The URL link points to the detailed report.
 
-* `BrokenURL` shows if any media segment is missing during downloading.
+* `BrokenURL` shows if any media segment is missing during downloading. If there is error, the link of missing URL list will be shown here.
