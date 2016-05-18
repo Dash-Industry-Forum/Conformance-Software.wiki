@@ -34,6 +34,10 @@ If you want to test a local MPD file, please use the following format:
 For example:
 `curl -F 'afile=@/home/xxx/MultiRate.mpd' -F 'urlcode=["upload","mpdvalidator",1]' http://vm1.dashif.org/conformance/current/webfe/process.php`
 
+The temporary result folder is located in `http://vm1.dashif.org/conformance/current/webfe/temp/`. Usually it has a name beginning with "id" and followed by random numbers. It's also possible to specify a name by e.g. `'foldername='NAME''` or `'foldername=NAME'`, which have the same effect. However, it's highly recommended not to do it unless you have a special usage. The reason is that if two folders have the same name, then the new results would overwrite the old ones. Especially when you use some simple words, the results might be wrong if other users are using the same name as you do! So please be very careful when using this option!
+
+We also restrict the format of the name you choose. Only name without "/" is accepted, which means that relative path is not allowed. If you for e.g. passed foldername `../xx` or `yy/xx` to our server, the final name would both be `xx`, which would located directly under the folder "temp".
+
 For more details, please refer to [Conformance Results](https://github.com/Dash-Industry-Forum/Conformance-Software/wiki/Conformance-Results).
 
 # Integration in a Web-service
