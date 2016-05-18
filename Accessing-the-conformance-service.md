@@ -36,7 +36,7 @@ For example:
 
 The temporary result folder is located in `http://vm1.dashif.org/conformance/current/webfe/temp/`. Usually it has a name starting with "id" and followed by random numbers. It's also possible to specify a name by e.g. `-F 'foldername='NAME''` or `-F 'foldername=NAME'`, which have the same effect. However, it's highly discouraged unless you have a special usage. The reason is that if two folders have the same name, then the new results would overwrite the old ones. Especially when you use some simple words, the results might be wrong if other users are using the same name as you do! So please be very careful when using this option!
 
-We also restrict the format of the name you choose. Only name without "/" is accepted, which means that relative path is not allowed. If you for e.g. passed foldername `../xx` or `yy/xx` to our server, the final name would both be `xx`, which would located directly under the folder "temp".
+We also restrict the format of the name you choose. Only name without "/" is accepted, which means that relative path is not allowed. If you for e.g. passed foldername `../xx` or `yy/xx` to our server, the final name would both be `xx`, which would be located directly in the folder "temp".
 
 For more details, please refer to [Conformance Results](https://github.com/Dash-Industry-Forum/Conformance-Software/wiki/Conformance-Results).
 
